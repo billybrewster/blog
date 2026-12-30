@@ -1,7 +1,7 @@
 baseURL = 'https://robbrooks.run/'
-languageCode = 'en-us'
+locale = 'en-US'
 title = 'Rob Brooks Run'
-theme = ["github.com/theNewDynamic/gohugo-theme-ananke/v2","hugo-shortcode-gallery"]
+theme = ["github.com/gohugo-ananke/ananke/v2","hugo-shortcode-gallery"]
 
 timeout = 600000 # This is requiered for larger galleries to be build
 defaultContentLanguage = "en"
