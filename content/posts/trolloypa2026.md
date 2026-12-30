@@ -295,6 +295,6 @@ I brought all of my food with me, so those costs were minimal.
 
 ## Maps
 
-Nordeca Tukart Varenr:2716 (Rondane 1:100,000)
-Nordeca Tukart Varenr: 2509 (Ringebu)
-Nordeca Tukart Varenr: 2495 (Oyer - Lillehammer)
+- Nordeca Tukart Varenr:2716 (Rondane 1:100,000)
+- Nordeca Tukart Varenr: 2509 (Ringebu)
+- Nordeca Tukart Varenr: 2495 (Oyer - Lillehammer)
